@@ -1,0 +1,3 @@
+* Unit tests per feature
+* UI tests for each screen
+* etc...
